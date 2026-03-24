@@ -1,0 +1,716 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TB-BASS IR Store — Impulse Responses Premium para Baixo</title>
+  <meta name="description" content="IRs captados de baixos lendários. Fodera, Sadowsky, Ken Smith, Warwick e mais — direto na sua pedaleira. Download imediato.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__text">TB-BASS <span class="logo__accent">IR</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#demo" class="nav__link">Demonstração</a>
+        <a href="#products" class="nav__link">Produtos</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#products" class="btn btn--sm btn--primary nav__cta">Comprar agora</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile overlay nav -->
+  <div class="nav-overlay" id="navOverlay">
+    <a href="#demo">Demonstração</a>
+    <a href="#products">Produtos</a>
+    <a href="#faq">FAQ</a>
+    <a href="#products" class="btn btn--lg btn--primary">Comprar agora</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__badge" data-animate="fade-up">
+        <span class="badge">🔊 IR premium direto na pedaleira · PIX e Cartão</span>
+      </div>
+      <h1 class="hero__h1" data-animate="fade-up" data-delay="100">
+        Seu baixo com timbre de <span class="text-gradient">estúdio profissional</span> em segundos.
+      </h1>
+      <p class="hero__subtitle" data-animate="fade-up" data-delay="200">
+        Impulse Responses captados de baixos lendários — Fodera, Sadowsky, Lakland, Warwick e mais. Carregue na pedaleira e sinta a diferença.
+      </p>
+      <div class="hero__actions" data-animate="fade-up" data-delay="300">
+        <a href="#products" class="btn btn--primary btn--lg">
+          <span>🛒 Ver Produtos</span>
+        </a>
+        <a href="#demo" class="btn btn--outline btn--lg">
+          <span>▶ Ouvir Demonstração</span>
+        </a>
+      </div>
+      <div class="hero__social-proof" data-animate="fade-up" data-delay="400">
+        <div class="avatars">
+          <div class="avatar" style="background: #f97316;">TB</div>
+          <div class="avatar" style="background: #8b5cf6;">RL</div>
+          <div class="avatar" style="background: #06b6d4;">JP</div>
+          <div class="avatar" style="background: #ec4899;">AF</div>
+          <div class="avatar" style="background: #22c55e;">MC</div>
+        </div>
+        <div class="hero__proof-text">
+          <div class="stars">★★★★★</div>
+          <span>4.9/5 — avaliado por baixistas reais</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Role para descobrir</span>
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- ============ BRANDS / COMPATIBILIDADE ============ -->
+  <section class="brands">
+    <div class="container">
+      <p class="brands__label">Compatível com as principais pedaleiras</p>
+      <div class="brands__grid">
+        <div class="brand-item">Mooer</div>
+        <div class="brand-item">Tank-B</div>
+        <div class="brand-item">Mk300</div>
+        <div class="brand-item">Mk20</div>
+        <div class="brand-item">Cuvave</div>
+        <div class="brand-item">Headrush</div>
+        <div class="brand-item">Ampero</div>
+        <div class="brand-item">Zoom</div>
+        <div class="brand-item">Line6</div>
+        <div class="brand-item">Valeton</div>
+        <div class="brand-item">Hotone</div>
+        <div class="brand-item">e outras</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEMO / COMPARAÇÃO ============ -->
+  <section class="demo section" id="demo">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Ouça a diferença</span>
+        <h2 class="section__title">Antes vs Depois: <span class="text-gradient">sinta com seus ouvidos</span></h2>
+        <p class="section__subtitle">Arraste o slider e compare o som seco (sem IR) com o som processado. A diferença é brutal.</p>
+      </div>
+
+      <div class="demo__comparator" data-animate="fade-up" data-delay="200">
+        <div class="comparator">
+          <div class="comparator__track">
+            <div class="comparator__waveform comparator__waveform--dry">
+              <div class="waveform-bars" id="waveformDry"></div>
+              <span class="comparator__label comparator__label--dry">SEM IR — Som Seco</span>
+            </div>
+            <div class="comparator__waveform comparator__waveform--wet" id="wetSide">
+              <div class="waveform-bars" id="waveformWet"></div>
+              <span class="comparator__label comparator__label--wet">COM IR — Profissional</span>
+            </div>
+            <div class="comparator__slider" id="comparatorSlider">
+              <div class="comparator__handle">
+                <span>◀ ▶</span>
+              </div>
+            </div>
+          </div>
+          <div class="comparator__controls">
+            <button class="btn btn--sm btn--outline" id="btnPlayDry">▶ Tocar SEM IR</button>
+            <button class="btn btn--sm btn--primary" id="btnPlayWet">▶ Tocar COM IR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo__stats" data-animate="fade-up" data-delay="300">
+        <div class="stat">
+          <span class="stat__number" data-count="16">0</span>
+          <span class="stat__text">IRs de baixos lendários disponíveis</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">3s</span>
+          <span class="stat__text">para carregar e começar a tocar</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">0</span>
+          <span class="stat__text">latência perceptível</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFÍCIOS ============ -->
+  <section class="benefits section" id="benefits">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Por que escolher a TB-BASS IR</span>
+        <h2 class="section__title">Tudo o que você precisa para <span class="text-gradient">soar incrível</span></h2>
+      </div>
+
+      <div class="benefits__grid">
+        <div class="benefit-card" data-animate="fade-up" data-delay="100">
+          <div class="benefit-card__icon">⚡</div>
+          <h3 class="benefit-card__title">Timbre Premium Instantâneo</h3>
+          <p class="benefit-card__text">Carregue o IR na pedaleira e pronto. Em segundos seu baixo soa como um instrumento de milhares de reais.</p>
+        </div>
+        <div class="benefit-card" data-animate="fade-up" data-delay="200">
+          <div class="benefit-card__icon">🛡️</div>
+          <h3 class="benefit-card__title">Direto na Pedaleira</h3>
+          <p class="benefit-card__text">Funciona com Mooer, Tank-B, Zoom, Line6, Headrush, Ampero, Valeton, Hotone e qualquer pedaleira que aceite IR em WAV.</p>
+        </div>
+        <div class="benefit-card" data-animate="fade-up" data-delay="300">
+          <div class="benefit-card__icon">🎸</div>
+          <h3 class="benefit-card__title">Captado de Baixos Reais</h3>
+          <p class="benefit-card__text">Cada IR foi captado a partir de instrumentos lendários — Fodera, Sadowsky, Warwick, Ken Smith e muito mais.</p>
+        </div>
+        <div class="benefit-card" data-animate="fade-up" data-delay="400">
+          <div class="benefit-card__icon">🎵</div>
+          <h3 class="benefit-card__title">Palco e Estúdio</h3>
+          <p class="benefit-card__text">IRs otimizados para sentar perfeitamente na mix. Funciona ao vivo e em gravações com qualidade profissional.</p>
+        </div>
+        <div class="benefit-card" data-animate="fade-up" data-delay="500">
+          <div class="benefit-card__icon">📥</div>
+          <h3 class="benefit-card__title">Download Imediato</h3>
+          <p class="benefit-card__text">Comprou, baixou. Receba seus arquivos instantaneamente. PIX e Cartão aceitos. Sem espera, sem complicação.</p>
+        </div>
+        <div class="benefit-card" data-animate="fade-up" data-delay="600">
+          <div class="benefit-card__icon">💬</div>
+          <h3 class="benefit-card__title">Suporte Pós-Venda Real</h3>
+          <p class="benefit-card__text">Dificuldade com o timbre? Nosso suporte é humano e dedicado. Ajudamos a ajustar até soar do jeito certo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUTOS ============ -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Nossos IRs</span>
+        <h2 class="section__title">Escolha o IR perfeito para <span class="text-gradient">o seu baixo</span></h2>
+        <p class="section__subtitle">Cada IR foi captado de um baixo lendário. Escolha o timbre que combina com seu estilo.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="products__filters" data-animate="fade-up" data-delay="100">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="available">Disponíveis</button>
+        <button class="filter-btn" data-filter="soon">Em Breve</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+      </div>
+
+      <div class="products__grid">
+
+        <!-- Bass Mods IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="100" data-category="available">
+          <div class="product-card__badge">17% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Bass Mods IR</h3>
+            <p class="product-card__desc">Grave definido, ataque rápido e presença moderna.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 59,00</span>
+              <span class="product-card__price">R$ 49,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/rtuwa88_720263" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fender 1978 IR -->
+        <div class="product-card product-card--soon" data-animate="fade-up" data-delay="150" data-category="soon">
+          <div class="product-card__badge product-card__badge--soon">EM BREVE</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Fender 1978 IR</h3>
+            <p class="product-card__desc">Vintage de verdade: grave redondo e cheio, médios orgânicos e aquele brilho antigo que encaixa perfeito na mix — ideal pra groove, rock, funk e worship.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 88,00</span>
+              <span class="product-card__price">R$ 78,00</span>
+              <span class="product-card__discount">11% OFF</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <button class="btn btn--disabled btn--sm" disabled>Em breve</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fender Ultra 2 IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="200" data-category="available">
+          <div class="product-card__badge">24% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Fender Ultra 2 IR</h3>
+            <p class="product-card__desc">Timbre limpo, quente e equilibrado.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 59,00</span>
+              <span class="product-card__price">R$ 45,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/w3x2i3r_700686" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Music Man IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="250" data-category="available">
+          <div class="product-card__badge">17% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Music Man IR</h3>
+            <p class="product-card__desc">Punch agressivo, slap estalado e presença absurda.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 59,00</span>
+              <span class="product-card__price">R$ 49,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/n9ji2mm_700692" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- G&L L-2500 Americano IR -->
+        <div class="product-card product-card--soon" data-animate="fade-up" data-delay="300" data-category="soon">
+          <div class="product-card__badge product-card__badge--soon">EM BREVE</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">G&amp;L L-2500 Americano IR</h3>
+            <p class="product-card__desc">Americano com punch e presença: graves firmes, médios agressivos e definição absurda — perfeito pra slap, rock e som moderno sem embolar.</p>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <button class="btn btn--disabled btn--sm" disabled>Em breve</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sadowsky M5 IR -->
+        <div class="product-card product-card--featured" data-animate="fade-up" data-delay="100" data-category="available premium">
+          <div class="product-card__badge product-card__badge--hot">🔥 Destaque</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Sadowsky M5 IR</h3>
+            <p class="product-card__desc">Grave cheio, médios polidos e definição premium.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 69,00</span>
+              <span class="product-card__price">R$ 59,00</span>
+              <span class="product-card__discount">14% OFF</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/36243of_6" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sadowsky Metroline IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="150" data-category="available">
+          <div class="product-card__badge">10% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Sadowsky Metroline IR</h3>
+            <p class="product-card__desc">Timbre clássico, suave e musical.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 39,00</span>
+              <span class="product-card__price">R$ 35,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/yaueq45_665688" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lakland SS44-75 IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="200" data-category="available premium">
+          <div class="product-card__badge">14% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Lakland SS44-75 IR</h3>
+            <p class="product-card__desc">Boutique americano com punch absurdo, slap cristalino e médios vivos.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 69,00</span>
+              <span class="product-card__price">R$ 59,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/wgonjnx_723722" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sadowsky NYC IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="250" data-category="available premium">
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Sadowsky NYC IR</h3>
+            <p class="product-card__desc">Flagship nova-iorquino com graves profundos e brilho cristalino.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price">R$ 69,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/3k2ofxi_750123" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fodera IR -->
+        <div class="product-card product-card--featured" data-animate="fade-up" data-delay="100" data-category="available premium">
+          <div class="product-card__badge product-card__badge--hot">🔥 Top Premium</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Fodera IR</h3>
+            <p class="product-card__desc">Referência absoluta em boutique bass. Grave profundo, médios tridimensionais e definição de estúdio.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price">R$ 89,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/8pw23r3_733800" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Swing Guitars Jazz Deluxe IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="150" data-category="available">
+          <div class="product-card__badge">22% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Swing Guitars Jazz Deluxe IR</h3>
+            <p class="product-card__desc">Timbre vintage com personalidade. Graves macios, médios encorpados e dinâmica musical perfeita para grooves, jazz, soul e bases orgânicas.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 89,00</span>
+              <span class="product-card__price">R$ 69,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/3ff2d5r_750130" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TRB JP2 IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="200" data-category="available">
+          <div class="product-card__badge">14% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">TRB JP2 IR</h3>
+            <p class="product-card__desc">Assinatura japonesa moderna. Grave firme, ataque rápido e equilíbrio perfeito para palco e estúdio.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 69,00</span>
+              <span class="product-card__price">R$ 59,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/ebr74qa_733818" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mayones Jabba 5 IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="250" data-category="available premium">
+          <div class="product-card__badge product-card__badge--premium">💎 Premium</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Mayones Jabba 5 IR</h3>
+            <p class="product-card__desc">Flagship europeu com profundidade e definição profissional.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 99,00</span>
+              <span class="product-card__price">R$ 89,00</span>
+              <span class="product-card__discount">10% OFF</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/388nbge_735148" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MTD 535-24 IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="300" data-category="available premium">
+          <div class="product-card__badge product-card__badge--premium">💎 Premium</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">MTD 535-24 IR</h3>
+            <p class="product-card__desc">Boutique luthier com dinâmica extrema e médios orgânicos.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 99,00</span>
+              <span class="product-card__price">R$ 89,00</span>
+              <span class="product-card__discount">10% OFF</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/3bgf2sv_735157" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Warwick Corvette IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="100" data-category="available">
+          <div class="product-card__badge product-card__badge--hot">25% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Warwick Corvette IR</h3>
+            <p class="product-card__desc">Médio encorpado e ataque metálico.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 79,00</span>
+              <span class="product-card__price">R$ 59,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/3frq3qm_719724" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ken Smith IR -->
+        <div class="product-card" data-animate="fade-up" data-delay="150" data-category="available">
+          <div class="product-card__badge product-card__badge--hot">25% OFF</div>
+          <div class="product-card__visual">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__content">
+            <h3 class="product-card__name">Ken Smith IR</h3>
+            <p class="product-card__desc">Resposta hi-fi, ultra definição e sustain perfeito.</p>
+            <div class="product-card__pricing">
+              <span class="product-card__price-old">R$ 79,00</span>
+              <span class="product-card__price">R$ 59,00</span>
+            </div>
+            <div class="product-card__actions">
+              <a href="#" class="btn btn--outline btn--sm">▶ Ver vídeo</a>
+              <a href="https://pay.cakto.com.br/zy8esjf_719715" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Comprar agora</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BUNDLE / OFERTA ============ -->
+  <section class="bundle section" id="bundle">
+    <div class="container">
+      <div class="bundle__card" data-animate="fade-up">
+        <div class="bundle__glow"></div>
+        <div class="bundle__content">
+          <span class="bundle__tag">🏷️ OFERTA ESPECIAL — TEMPO LIMITADO</span>
+          <h2 class="bundle__title">Leve TODOS os IRs com <span class="text-gradient">desconto exclusivo</span></h2>
+          <p class="bundle__subtitle">
+            São <strong>16 IRs de baixos lendários</strong>, todos os timbres que você precisa em um único pacote. O melhor custo-benefício da loja.
+          </p>
+          <div class="bundle__pricing">
+            <div class="bundle__price-old">
+              <span>Separados sairiam por</span>
+              <span class="line-through">R$ 1.099,00</span>
+            </div>
+            <div class="bundle__price-new">
+              <span>Bundle completo por</span>
+              <span class="bundle__price-value">R$ 549,00</span>
+            </div>
+          </div>
+          <div class="bundle__savings">
+            <span>💰 Você economiza mais de R$ 550,00</span>
+          </div>
+          <div class="bundle__includes">
+            <div class="bundle__include-item">✅ Todos os 14 IRs disponíveis</div>
+            <div class="bundle__include-item">✅ + 2 IRs "Em Breve" inclusos ao lançar</div>
+            <div class="bundle__include-item">✅ Fodera, Sadowsky, Ken Smith, MTD...</div>
+            <div class="bundle__include-item">✅ Download imediato</div>
+            <div class="bundle__include-item">✅ Suporte pós-venda dedicado</div>
+            <div class="bundle__include-item">✅ PIX ou Cartão de Crédito</div>
+          </div>
+          <a href="#" class="btn btn--primary btn--xl">
+            🛒 Quero o Bundle Completo
+          </a>
+          <p class="bundle__urgency">
+            ⏰ Oferta válida por tempo limitado. <strong id="bundleCountdown">23 pessoas</strong> compraram nas últimas 24h.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GARANTIA ============ -->
+  <section class="guarantee section" id="guarantee">
+    <div class="container">
+      <div class="guarantee__card" data-animate="fade-up">
+        <div class="guarantee__icon">🛡️</div>
+        <h2 class="guarantee__title">Suporte Pós-Venda Real e Dedicado</h2>
+        <p class="guarantee__text">
+          Teve qualquer dificuldade com o timbre após a compra? Fique tranquilo. Nosso suporte pós-venda é <strong>real, humano e dedicado</strong>. Se o timbre não ficar como você esperava, nós te ajudamos a ajustar, configurar e extrair o máximo do seu instrumento — até ele soar do jeito certo.
+        </p>
+        <p class="guarantee__tip">💡 Recomendamos o uso de cordas novas ou semi-novas para melhor resultado.</p>
+        <div class="guarantee__badges">
+          <span>✅ Suporte humano</span>
+          <span>✅ Ajuste personalizado</span>
+          <span>✅ Compra segura</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">Dúvidas Frequentes</span>
+        <h2 class="section__title">Tudo o que você precisa <span class="text-gradient">saber</span></h2>
+      </div>
+
+      <div class="faq__list" data-animate="fade-up" data-delay="200">
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>Teve qualquer dificuldade com o timbre após a compra?</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Fique tranquilo. Nosso suporte pós-venda é real, humano e dedicado. Se o timbre não ficar como você esperava, nós te ajudamos a ajustar, configurar e extrair o máximo do seu instrumento — até ele soar do jeito certo. Recomendamos o uso de cordas novas ou semi-novas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>O que é um IR?</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Um Impulse Response (IR) é uma "impressão digital" sonora de um instrumento real. Quando você carrega um IR na pedaleira, ele transforma o timbre do seu baixo para soar como aquele instrumento — Fodera, Sadowsky, Warwick, etc. É a forma mais rápida e acessível de ter timbres premium.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>Funciona em quais pedaleiras?</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Mooer, Tank-B, Mk300, Mk20, Cuvave, Headrush, Ampero, Zoom, Line6, Valeton, Hotone e outras. Se você está em dúvida se a sua pedaleira tem suporte a Impulse Response (IR), faça uma pesquisa rápida no Google para confirmar se o seu modelo é compatível com IR Loader e carregamento de IR.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>Qual o formato dos arquivos?</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Todos os IRs são entregues em formato WAV — o formato universal aceito por praticamente todas as pedaleiras e softwares do mercado.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>Como funciona a entrega?</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>A entrega é 100% digital e imediata. Após a confirmação do pagamento (PIX na hora, cartão em minutos), você recebe o link para download por email. Em menos de 5 minutos você já pode estar usando seu IR na pedaleira.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="final-cta section" id="final-cta">
+    <div class="container">
+      <div class="final-cta__card" data-animate="fade-up">
+        <div class="final-cta__glow"></div>
+        <h2 class="final-cta__title">Pronto para transformar <span class="text-gradient">o timbre do seu baixo</span>?</h2>
+        <p class="final-cta__text">Escolha seu IR e comece a soar como os baixos mais lendários do mundo — direto na sua pedaleira. PIX e Cartão aceitos.</p>
+        <div class="final-cta__actions">
+          <a href="#products" class="btn btn--primary btn--xl">🛒 Escolher Meu IR</a>
+          <a href="#bundle" class="btn btn--outline btn--xl">🔥 Ver Bundle Completo</a>
+        </div>
+        <div class="final-cta__trust">
+          <span>🛡️ Suporte pós-venda</span>
+          <span>⚡ Download imediato</span>
+          <span>💳 PIX e Cartão</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__text">TB-BASS <span class="logo__accent">IR</span></span>
+        <p>IR premium direto na pedaleira — para baixistas que levam seu timbre a sério.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#products">Produtos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#guarantee">Suporte</a>
+      </div>
+      <div class="footer__legal">
+        <p><strong>Aviso Legal:</strong></p>
+        <p>A TB-BASS IR comercializa seus produtos exclusivamente por meio dos canais oficiais informados neste site. Arquivos adquiridos por terceiros, revendas não autorizadas, compartilhamentos ou qualquer outra forma de obtenção fora dos canais oficiais não conferem direito a suporte técnico, atualizações ou qualquer tipo de assistência.</p>
+        <p>É proibida a reprodução, distribuição, revenda, compartilhamento ou qualquer forma de exploração comercial deste conteúdo sem autorização expressa do titular dos direitos.</p>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 TB-BASS IR — Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/5575988674964" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16.004 2.002c-7.732 0-14.002 6.27-14.002 14.002 0 2.468.657 4.876 1.904 6.988L2 30l7.193-1.884A13.94 13.94 0 0 0 16.004 30c7.732 0 14.002-6.27 14.002-14.002S23.736 2.002 16.004 2.002Zm0 25.604a11.56 11.56 0 0 1-5.9-1.612l-.424-.252-4.268 1.118 1.14-4.16-.276-.44a11.55 11.55 0 0 1-1.776-6.26c0-6.396 5.206-11.602 11.604-11.602S27.606 9.604 27.606 16s-5.206 11.606-11.602 11.606Zm6.362-8.686c-.35-.174-2.066-1.02-2.386-1.136-.32-.118-.552-.174-.784.174-.232.348-.9 1.136-1.104 1.37-.204.232-.406.262-.756.088-.35-.174-1.478-.544-2.814-1.736-1.04-.926-1.742-2.07-1.946-2.42-.204-.35-.022-.538.154-.712.158-.156.35-.406.524-.61.174-.204.232-.35.348-.582.118-.232.058-.436-.028-.61-.088-.174-.784-1.89-1.074-2.588-.282-.68-.57-.588-.784-.598l-.668-.012c-.232 0-.61.088-.928.436-.32.348-1.218 1.192-1.218 2.906s1.248 3.37 1.422 3.602c.174.232 2.454 3.748 5.95 5.254.832.358 1.482.572 1.988.732.836.266 1.596.228 2.198.138.67-.1 2.066-.844 2.358-1.66.29-.816.29-1.516.204-1.66-.088-.146-.32-.232-.67-.408Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
